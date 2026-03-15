@@ -1,24 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+import Input from "./components/Input"
+import Button from "./components/Button"
 
-function App() {
+import { Container, Content, Row, Column } from "./styles";
+
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Container>{/* conteiner principal centralizando o conteúdo */}
+      <Content>{/* conteúdo quadraro criado ao centro */}
+        <Input />
+        <Row>
+          <Button label="9"/>
+          <Button label="8"/>
+          <Button label="7"/>
+          <Button label="-"/>
+        </Row>
+        <Row>
+          <Button label="6"/>
+          <Button label="5"/>
+          <Button label="4"/>
+          <Button label="+"/>
+        </Row>
+        <Row>
+          <Button label="3"/>
+          <Button label="2"/>
+          <Button label="1"/>
+          <Button label="="/>
+        </Row>
+      </Content>
+    </Container>
   );
 }
 
