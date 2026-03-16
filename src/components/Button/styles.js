@@ -8,4 +8,8 @@ export const ButtomContainer = styled.button`
     font-size: 24px;
     font-weight: 700;
     flex: 1;
+
+    &:hover {
+        opacity: 60%;
+    }
 `
